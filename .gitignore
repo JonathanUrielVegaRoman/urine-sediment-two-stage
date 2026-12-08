@@ -1,0 +1,11 @@
+__pycache__/
+dataset/
+modelo/
+*.pth
+*.pt
+yolo_runs/
+yolo_dataset*/
+experimentos_revision/variantes*/
+experimentos_revision/cache_*.json
+experimentos_revision/precision_completa/
+dataset_particulas*.json
